@@ -6,7 +6,7 @@ Hundreds of thousands of openly-licensed and public-domain texts — Project Gut
 
 **Definition of shipped:** playable** for learners (open-audiobook host / open-publisher / archive), in open formats, with license + attribution + speaker-consent reference + provenance recorded and the human/synthetic label present. Rendered-but-not-published ≠ shipped.
 
-This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Get started: https://github.com/Hee-Lee-Oss-Projects/hee-lee-oss-downloads
+This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Get started: https://github.com/HeeLeeOss/hee-lee-oss-downloads
 
 ## Plan
 - [PLAN.md](./PLAN.md) — robust enterprise plan (vision, architecture, roadmap, risks; includes an applied-improvements appendix + review sign-off)
@@ -16,7 +16,7 @@ This is a **Hee-Lee Oss** good-deed project. Contributors pull a task, do it wit
 ## Contribute
 ```bash
 hee-lee-oss browse
-hee-lee-oss next --repo Hee-Lee-Oss-Projects/read-aloud-audio --no-fork
+hee-lee-oss next --repo HeeLeeOss/read-aloud-audio --no-fork
 ```
 
 ## Licensing & review
